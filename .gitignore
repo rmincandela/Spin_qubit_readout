@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+._*
+# MATLAB
+*.asv
+*.autosave
+*.mat
+slprj/
+# Logs / temp
+*.log
+*.tmp
+*~
+.vscode/
+.idea/
